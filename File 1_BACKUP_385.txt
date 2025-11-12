@@ -1,0 +1,7 @@
+File 1
+Cambio 2
+<<<<<<< HEAD
+Cambio para solucionar el error
+=======
+Cambio en rama Portada
+>>>>>>> portada
